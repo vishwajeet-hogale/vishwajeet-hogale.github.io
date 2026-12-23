@@ -13,6 +13,16 @@
 
 window.PROJECTS = [
   {
+    title: "Agent-OS: A Local Multi-Agent System for My Job Search",
+    subtitle: "Personal project",
+    description: "A personal AI agent that helps run my job search. I chat with it in plain language, like \"reach out to this recruiter\" or \"prep me for Friday's interview\", and an orchestrator hands each request to the right specialist: agents that match my resumes to a role, write cold emails and follow-ups, watch my inbox for replies, and help me prepare for interviews. The agents act through MCP servers for Gmail and email sending, and nothing leaves my machine without my approval. Short-term memory follows the current conversation, while long-term memory remembers past chats, contacts, and outreach history, so it picks up where we left off. It all runs on small open models on my laptop.",
+    image: "images/agent-os.png",
+    links: [
+      { label: "Code", url: "https://github.com/vishwajeet-hogale/Agent-OS" }
+    ],
+    highlight: false
+  },
+  {
     title: "Tiny-VLA: Robot Imitation Learning with LeRobot",
     subtitle: "Personal project (in progress)",
     description: "A hands-on build-up to vision-language-action models, starting with the PushT pushing task in Hugging Face LeRobot. I wrote my own rollout loop for a pretrained diffusion policy (simulator-to-policy observation mapping, normalization, and the action-chunk queue), instrumented it to count denoising passes and peak GPU memory, and validated it against lerobot-eval on the same seeds (80% vs 70% success). Next: training an ACT policy on a 4GB GPU and evaluating every checkpoint.",
